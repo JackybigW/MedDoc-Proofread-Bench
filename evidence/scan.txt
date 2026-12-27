@@ -1,0 +1,11 @@
+v0.2 local review audit, 2026-12-27 UTC
+
+Scope: all 69 files in the clean review distribution, including the manifest and this record.
+The v0.1 archive and the outer ZIP container are excluded from the manifest.
+Scanned paths and UTF-8 text, including model outputs, patches, scripts and source attribution.
+Parsed all 160 TSV records. Checked Base64 page data and references against the 15 frozen PNG digests.
+Checked PNG metadata and verified source render identity independently in rebuild.txt.
+Repeated the scan on decompressed ZIP entries. No private host or organization markers, local home or
+scratch paths, private network addresses, task identifiers, bearer secrets, credential assignments,
+private keys or secret-token patterns matched. No model weights or local environment files included.
+Result: 0 matches. This is a pattern-based gate, not a guarantee against every possible disclosure.

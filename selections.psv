@@ -1,0 +1,81 @@
+source.page|lines|printed|noise|error|trap
+10210318.2|3|T1D|TlD|confusable|T1D
+10210318.2|5-6|β-cells|B-cells|greek|β-cells
+10210318.2|37|16.6|166|decimal|DR3/DR4
+10210318.2|68|aluminum|alurninum|confusable|aluminum
+10210318.2|69|HbA1c|HbAlc|confusable|HbA1c
+10210318.4|8|μg/mL|mg/mL|unit|μg/mL
+10210318.4|9-10|sequen- tially|sequen tially|linebreak|IMCY-0098
+10210318.4|11|25 μg|25 ug|unit|3 × 25 μg
+10210318.4|35|37.1|371|decimal|37.1
+10210318.4|62|C-peptide|Cpeptide|hyphen|hemoglobin
+10687811.2|28-29|TNF-α|TNF-a|greek|Tumour
+10687811.2|31|MUC1|MUCl|confusable|A549
+10687811.2|38|over-expression|overexpression|hyphen|MUC1
+10687811.2|42|NF-κB|NF-kB|greek|signalling
+10687811.2|79-80|Per- son’s|Per son’s|linebreak|Per- son’s
+10775514.4|3|mRNA|rnRNA|confusable|BRCA1
+10775514.4|39|DRFS|DRF5|confusable|DRFS
+10775514.4|80|BRCA1-like|BRCA1like|hyphen|tumors
+10775514.4|88|25.0|250|decimal|gBRCA1m
+10775514.4|93|gBRCA1wt|gBRCAlwt|confusable|gBRCA1wt
+11134616.2|17-18|hae- moglobin|hae moglobin|linebreak|glycaemic
+11134616.2|19|long-term|longterm|hyphen|glycemia
+11134616.2|49|T2D|T2O|confusable|GP
+11134616.2|86|6.5|65|decimal|mmol/mol
+11218128.2|5|β-cells|8-cells|greek|β-cells
+11218128.2|9|[4–7]|[4–1]|confusable|glycaemic
+11218128.2|10|HbA1c|HbAic|confusable|haemoglobin
+11218128.2|16|multifaceted|rnultifaceted|confusable|paediatric
+11414261.4|4-5|paral- lel|@55|column|randomised
+11414261.4|40|memories|rnemories|confusable|enrolment
+11414261.4|55|tool|too1|confusable|computerised
+11414261.4|56-57|web- based|@7|column|SMART-TRIAL
+11590543.2|40|unfavourable|unfavourab1e|confusable|unfavourable
+11590543.2|42|carrageenan|carragee nan|spacing|glycaemic
+11590543.2|52|cross-over|crossover|hyphen|randomised
+11590543.2|57|Tübingen|Tubingen|diacritic|Tübingen
+11515781.2|7|respiratory|respirat0ry|confusable|diarrhoea
+11515781.2|14|centres|cen tres|spacing|centres
+11515781.2|24-25|Staphy- lococcus|@77|column|Escherichia coli
+11515781.2|30|Ile-Ife|lle-Ife|confusable|Ile-Ife
+11603672.2|11|falciparum|falciparurn|confusable|Plasmodium falciparum
+11603672.2|45|4.1|41|decimal|half-lives
+11603672.2|50|Co-administration|Coadministration|hyphen|piperaquine
+11603672.2|60|(ACPR28)|(ACPR2B)|subscript|ACPR28
+11180388.4|5|mmol/mol|mmol/mo1|unit|HbA1c
+11180388.4|23|μg|mg|unit|ISTD
+11180388.4|65|0.05|005|decimal|two-sided
+11180388.4|76|Smirnov|Smimov|confusable|Kolmogorov
+11465573.2|49|aspect|aspecl|confusable|focussed
+11465573.2|84-85|tempera- ture|tempera ture|linebreak|modelling
+11092148.2|17|alfentanil|aIfentanil|confusable|fentanyl
+11092148.2|24|remimazolam|remirnazolam|confusable|midazolam
+11092148.2|34|ED90|ED9O|confusable|ED90
+11092148.2|66|CO2|C02|subscript|end-tidal
+11092148.2|67|SpO2|Sp02|subscript|SpO2
+11092148.2|72|alfentanil|alfentani1|confusable|protocols,,alfentanil
+11092148.2|73|μg/kg|mg/kg|unit|Yichang
+11092148.2|76|0.2|02|decimal|mg/kg
+11092148.2|79|0.025|0025|decimal|mg/kg
+11092148.2|82|0.025|0.25|decimal|0.11
+11092148.2|84|BCD-UDM|BCDUDM|hyphen|sequeential
+10210318.5|51|imbalanced|irnbalanced|confusable|a These
+10210318.5|58|dose B|dose 8|confusable|n = 9
+10210318.5|74|kg/m2|kg/mZ|superscript|BMI
+10210318.5|81|Cmax|Crnax|subscript|C-peptide
+10210318.5|84|0.873|0873|decimal|±
+10210318.5|93|normalized|norrnalized|confusable|normalized
+10210318.5|117|ZnT8|ZnTB|confusable|GAD65
+10210318.5|149|DR3+|DR3−|superscript|DR4−
+11603672.4|20|EC50|EC5O|subscript|EC50
+11603672.4|57|h−1|h1|superscript|0.048
+11603672.2|54|falciparum|faIciparum|confusable|P. falciparum
+11603672.2|56|artefenomel|artefenornel|confusable|piperaquine
+11603672.2|91|DSM265|D5M265|confusable|artefenomel
+10687811.2|52|κ|k|greek|TNF-α-induced
+10687811.2|74|IL-1β|IL-18|greek|MUC1
+10775514.4|20|BRCA2|BRCAZ|confusable|BRCA1
+10775514.4|29|primary|prirnary|confusable|tumors
+11218128.2|87|haemoglobin|haemogIobin|confusable|haemoglobin
+11414261.4|54|1:1|1:l|confusable|randomised

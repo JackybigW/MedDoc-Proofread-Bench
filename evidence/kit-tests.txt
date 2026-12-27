@@ -1,0 +1,16 @@
+test_abstention (test_meddoc_score.TestMedDoc.test_abstention) ... ok
+test_copy_no_edits (test_meddoc_score.TestMedDoc.test_copy_no_edits) ... ok
+test_diagnostics_preserve_content (test_meddoc_score.TestMedDoc.test_diagnostics_preserve_content) ... ok
+test_invalid_prediction_indices (test_meddoc_score.TestMedDoc.test_invalid_prediction_indices) ... ok
+test_invalid_references (test_meddoc_score.TestMedDoc.test_invalid_references) ... ok
+test_keep_line_end_hyphen (test_meddoc_score.TestMedDoc.test_keep_line_end_hyphen) ... ok
+test_micro_and_outer_space_diagnostics (test_meddoc_score.TestMedDoc.test_micro_and_outer_space_diagnostics) ... ok
+test_no_normalization (test_meddoc_score.TestMedDoc.test_no_normalization) ... ok
+test_perfect_shuffled (test_meddoc_score.TestMedDoc.test_perfect_shuffled) ... ok
+test_unbalanced_rates_and_disjoint_pairs (test_meddoc_score.TestMedDoc.test_unbalanced_rates_and_disjoint_pairs) ... ok
+test_wrong_repair_and_collateral_edit (test_meddoc_score.TestMedDoc.test_wrong_repair_and_collateral_edit) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.001s
+
+OK

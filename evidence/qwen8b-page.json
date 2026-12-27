@@ -1,0 +1,2835 @@
+{
+  "repo": "unsloth/Qwen3-VL-8B-Instruct-GGUF",
+  "revision": "b93a7ee713758252c555be4210c00540df954dc2",
+  "weights": {
+    "Qwen3-VL-8B-Instruct-Q4_K_M.gguf": "108e7ff92b78eefd3db4741885104acba514255c11b617d3c7b197a5f46efe89",
+    "mmproj-F16.gguf": "d406d03ebabefdef86a2c86bf0c1b65f9e046f7a81c218f25de4931b46a07fc4"
+  },
+  "runtime": "version: 1.2.0-dev (build 1, commit a730967)",
+  "tsv_sha256": "531cf6a046339b081047236f03a4e82d67d954da6518672ff17576b6679d01ec",
+  "workers": 4,
+  "options": [
+    "-ngl",
+    "0",
+    "-t",
+    "1",
+    "-tb",
+    "5",
+    "-np",
+    "1",
+    "-c",
+    "4096",
+    "-b",
+    "2048",
+    "-ub",
+    "2048",
+    "--image-max-tokens",
+    "1536",
+    "--threads-http",
+    "2",
+    "--poll",
+    "0",
+    "--poll-batch",
+    "0",
+    "--no-warmup"
+  ],
+  "resumed": {
+    "options": [
+      "-ngl",
+      "0",
+      "-t",
+      "10",
+      "-tb",
+      "10",
+      "-np",
+      "1",
+      "-c",
+      "4096",
+      "-b",
+      "2048",
+      "-ub",
+      "2048",
+      "--image-max-tokens",
+      "1536",
+      "--threads-http",
+      "2",
+      "--no-warmup"
+    ],
+    "indices": {
+      "page": [
+        2,
+        10,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        35,
+        36,
+        37,
+        52,
+        57,
+        62,
+        82,
+        84,
+        85,
+        90,
+        92
+      ],
+      "zoom": []
+    }
+  },
+  "mode": "page",
+  "predictions": [
+    {
+      "index": 1,
+      "prediction": "β-cells, leading to insulin deficiency [1]. Type 1 diabetes",
+      "finish_reason": "stop",
+      "prompt_tokens": 1712,
+      "completion_tokens": 16,
+      "request_sha256": "b8d28b82bda947d3ff3b3e86d8a13fa18596f68e4de7704696181159905c3659"
+    },
+    {
+      "index": 2,
+      "prediction": "IMCY-0098 dose B (n = 9)",
+      "finish_reason": "stop",
+      "prompt_tokens": 1752,
+      "completion_tokens": 16,
+      "request_sha256": "8c526694a0a6ad567638da9401732b95462059ddcfcd74a4edefda9cc76e2472"
+    },
+    {
+      "index": 3,
+      "prediction": "formulated with aluminum hydroxide (GAD-alum) was",
+      "finish_reason": "stop",
+      "prompt_tokens": 1759,
+      "completion_tokens": 15,
+      "request_sha256": "d0cc13368b5d26617b5de8b52baf0195c05afe2185342877f67478fce7965ea8"
+    },
+    {
+      "index": 4,
+      "prediction": "ducted on patients with BRCA1-like tumors.",
+      "finish_reason": "stop",
+      "prompt_tokens": 1754,
+      "completion_tokens": 11,
+      "request_sha256": "99f42e477f1e9cf7c898d032fbde8a46958869bee7035f6f43292f4bc9817ee6"
+    },
+    {
+      "index": 5,
+      "prediction": "Patients allocated to receive IMCY-0098 were sequentially enrolled to receive dose A (first administration",
+      "finish_reason": "stop",
+      "prompt_tokens": 1767,
+      "completion_tokens": 22,
+      "request_sha256": "3db53a368e585dc77e0235063f2c1d8c9829b0f1d854816d5e69920b9ee27cad"
+    },
+    {
+      "index": 6,
+      "prediction": "randomised, double-blind cross-over study to test the",
+      "finish_reason": "stop",
+      "prompt_tokens": 1753,
+      "completion_tokens": 12,
+      "request_sha256": "cdca0d0d777c7bc4700598c81dea0494a836866b2826761bcca2d3424eb389bf"
+    },
+    {
+      "index": 7,
+      "prediction": "intolerance [7] and exacerbates unfavourable effects of",
+      "finish_reason": "stop",
+      "prompt_tokens": 1756,
+      "completion_tokens": 14,
+      "request_sha256": "2428f2c0e33ab49393bfcbeab0e8c0df5ba3047237767200d6d4b3bd04e56ebf"
+    },
+    {
+      "index": 8,
+      "prediction": "formulated with aluminum hydroxide (GAD-alum) was",
+      "finish_reason": "stop",
+      "prompt_tokens": 1756,
+      "completion_tokens": 15,
+      "request_sha256": "11074684a9ea73f9ca9a1bc755a7121beee244f1835f3dae5c663049fe946551"
+    },
+    {
+      "index": 9,
+      "prediction": "a difference between groups using a two-sided α of 0.05.",
+      "finish_reason": "stop",
+      "prompt_tokens": 1714,
+      "completion_tokens": 17,
+      "request_sha256": "27367bd5409fc6ba1dffcd5a0feac8f87f4bc36bf512198c989b6fc93412c9b0"
+    },
+    {
+      "index": 10,
+      "prediction": "MMTT: C-peptide normalized AUC, nmol/L",
+      "finish_reason": "stop",
+      "prompt_tokens": 1759,
+      "completion_tokens": 14,
+      "request_sha256": "ecf912f65e098df7b27e65538533610cc161dc65f879c09ed04a555066711be7"
+    },
+    {
+      "index": 11,
+      "prediction": "a difference between groups using a two-sided α of 0.05.",
+      "finish_reason": "stop",
+      "prompt_tokens": 1713,
+      "completion_tokens": 17,
+      "request_sha256": "88caad3b0f0b223954407759a1e3122bef9b81a6bb123ae26e9387f0df913c25"
+    },
+    {
+      "index": 12,
+      "prediction": "was to be postponed until the temperature was < 37.1 °C.",
+      "finish_reason": "stop",
+      "prompt_tokens": 1758,
+      "completion_tokens": 18,
+      "request_sha256": "8f2c5420289d923f902b4329ac6319687d28f52f1570a2489662ff444b0bd05c"
+    },
+    {
+      "index": 13,
+      "prediction": "remimazolam, we set the dose at 0.2 mg/kg for the first enrolled",
+      "finish_reason": "stop",
+      "prompt_tokens": 1717,
+      "completion_tokens": 22,
+      "request_sha256": "ca1008e2c94fa3ba687fdb6f2806a0ea2e31954fe86c93e5b4e1e55d4d9fa667"
+    },
+    {
+      "index": 14,
+      "prediction": "sequential method (BCD-UDM) (Fig. 1).",
+      "finish_reason": "stop",
+      "prompt_tokens": 1715,
+      "completion_tokens": 16,
+      "request_sha256": "4cd23ea1ff77735612679d65d960588fc48658348f637fda083ce30c3aa0700f"
+    },
+    {
+      "index": 15,
+      "prediction": "children with RSV-associated ALRIs. Tumour necrosis factor alpha (TNF-α) is the key regulator of MUC1 expression",
+      "finish_reason": "stop",
+      "prompt_tokens": 1774,
+      "completion_tokens": 32,
+      "request_sha256": "7572b9ddca3855895e533fb09e97fba285fb5f2d7e08c00dc1e29f49cf403f67"
+    },
+    {
+      "index": 16,
+      "prediction": "and short-acting opioids (e.g., alfentanil or fentanyl) are",
+      "finish_reason": "stop",
+      "prompt_tokens": 1716,
+      "completion_tokens": 19,
+      "request_sha256": "c41b32fede1184793baaf624480a8826a83c7694fce5299c59df22747bc60c76"
+    },
+    {
+      "index": 17,
+      "prediction": "reaches 16.6 in DR3/DR4 heterozygote individuals) [11].",
+      "finish_reason": "stop",
+      "prompt_tokens": 1764,
+      "completion_tokens": 24,
+      "request_sha256": "c5df827d37c18895abd520340f13b77ed6934d99c03ff15b60e67924cc8d0355"
+    },
+    {
+      "index": 18,
+      "prediction": "heart rate (HR), electrocardiogram (ECG), end-tidal CO2,",
+      "finish_reason": "stop",
+      "prompt_tokens": 1718,
+      "completion_tokens": 20,
+      "request_sha256": "f4fa7cc21b3cc2e7f44e17ee7b254b943c8c1106cda3e3dcc3a670a27eb472e8"
+    },
+    {
+      "index": 19,
+      "prediction": "DR3−/DR4−",
+      "finish_reason": "stop",
+      "prompt_tokens": 1749,
+      "completion_tokens": 8,
+      "request_sha256": "efa299ff28dabe7f29d0715ce1615a70e03e67e9c9f981405ca880d1622f1124"
+    },
+    {
+      "index": 20,
+      "prediction": "risk of bacterial infections in daycare centres. These",
+      "finish_reason": "stop",
+      "prompt_tokens": 1751,
+      "completion_tokens": 10,
+      "request_sha256": "181dbcc8d4547d25ca50be05d3619c9c1636dab314202a983f4d988e111644a9"
+    },
+    {
+      "index": 21,
+      "prediction": "and its abbreviation, glycated haemoglobin or HbA1c",
+      "finish_reason": "stop",
+      "prompt_tokens": 1716,
+      "completion_tokens": 16,
+      "request_sha256": "5bd92a6d0520a72a01e9e825dbb073b2d074e96dccc7997d3a84bb81894e8cbc"
+    },
+    {
+      "index": 22,
+      "prediction": "correlated with HbA1c changes [24].",
+      "finish_reason": "stop",
+      "prompt_tokens": 1755,
+      "completion_tokens": 14,
+      "request_sha256": "8d9835ead7f3a75f79e595d428d6407866d9ce7a20a4a173e4beb28412edd865"
+    },
+    {
+      "index": 23,
+      "prediction": "adjuvant (alum) at a concentration of 500 μg/mL.",
+      "finish_reason": "stop",
+      "prompt_tokens": 1761,
+      "completion_tokens": 20,
+      "request_sha256": "d1a9286300a71cc44f8e1940c05cf0704b0f354c065b31581a5f44dd8d4600bd"
+    },
+    {
+      "index": 24,
+      "prediction": "activation, we explored the role of the NF-kB signalling",
+      "finish_reason": "stop",
+      "prompt_tokens": 1755,
+      "completion_tokens": 13,
+      "request_sha256": "9af99fd930483ecb279c2af7809bee5ad20b48dd070a47f8c99deba07e43f045"
+    },
+    {
+      "index": 25,
+      "prediction": "ance half-lives of 4.1 h to 5.6 h following single doses of",
+      "finish_reason": "stop",
+      "prompt_tokens": 1761,
+      "completion_tokens": 21,
+      "request_sha256": "b79a4645fd1fa22308efc7b91bd03de535906e7966d06541229aac6eb4d7ea03"
+    },
+    {
+      "index": 26,
+      "prediction": "midazolam [9]. However, comparing remimazolam to",
+      "finish_reason": "stop",
+      "prompt_tokens": 1713,
+      "completion_tokens": 17,
+      "request_sha256": "82ad29b4828a82923215d81ac8fa95610db61c901de623353fd090d4b694a2b4"
+    },
+    {
+      "index": 27,
+      "prediction": "dose was lowered by 0.25 mg/kg (probability: b=0.11)",
+      "finish_reason": "stop",
+      "prompt_tokens": 1720,
+      "completion_tokens": 23,
+      "request_sha256": "b921a44542d83f543446b0bfa7bb9c653488e85275efbe3202cea2c40ddb991f"
+    },
+    {
+      "index": 28,
+      "prediction": "with uncomplicated P. falciparum malaria (predomi-",
+      "finish_reason": "stop",
+      "prompt_tokens": 1758,
+      "completion_tokens": 16,
+      "request_sha256": "1b8720114060d442c5b706bcab27892c1265be1a02f746724513ba2f33940909"
+    },
+    {
+      "index": 29,
+      "prediction": "artefenomel combined with 450 mg of DSM265 would",
+      "finish_reason": "stop",
+      "prompt_tokens": 1762,
+      "completion_tokens": 19,
+      "request_sha256": "842a7dd1e9871e72c903b48389c1c7aa5b8f066bad374fea5d33e424a0569b1f"
+    },
+    {
+      "index": 30,
+      "prediction": "DR3+/DR4−",
+      "finish_reason": "stop",
+      "prompt_tokens": 1748,
+      "completion_tokens": 7,
+      "request_sha256": "ac3d540df147e3b15157b1e7e2bffee45996c6d1c0fc1e5ea29d8afac160e685"
+    },
+    {
+      "index": 31,
+      "prediction": "BMI, kg/m², mean ± SD",
+      "finish_reason": "stop",
+      "prompt_tokens": 1751,
+      "completion_tokens": 10,
+      "request_sha256": "0ec3c4e1dbff87e0f651f990c901adcc772073b55ff0afdbaa155b7d0ff168aa"
+    },
+    {
+      "index": 32,
+      "prediction": "0.873 ± 0.342",
+      "finish_reason": "stop",
+      "prompt_tokens": 1755,
+      "completion_tokens": 13,
+      "request_sha256": "29868d6f6f24c8d79af45c78ab2dbd9e1990a31d8a5fefb2df4f69a5858548bc"
+    },
+    {
+      "index": 33,
+      "prediction": "focussed on a single aspect: temperature. The effect of",
+      "finish_reason": "stop",
+      "prompt_tokens": 1754,
+      "completion_tokens": 14,
+      "request_sha256": "32b37b28277a9869d556d622d25fbd8dc1df6b7f5d19687ad85167096a3a0c77"
+    },
+    {
+      "index": 34,
+      "prediction": "This was a randomised controlled trial with two parallel arms designed to compare the efficacy of a remotely-",
+      "finish_reason": "stop",
+      "prompt_tokens": 1766,
+      "completion_tokens": 21,
+      "request_sha256": "cce29d923dc213a84642aaa63840aaf12f6b3eb808b02e2d05b577a0a804e6ec"
+    },
+    {
+      "index": 35,
+      "prediction": "for uncomplicated Plasmodium falciparum malaria,",
+      "finish_reason": "stop",
+      "prompt_tokens": 1756,
+      "completion_tokens": 15,
+      "request_sha256": "90157aeae54b7fd6d9d6e3b35b5d20210371cd9a21628a63261a9c5fa23e3876"
+    },
+    {
+      "index": 36,
+      "prediction": "According to our institute protocols, alfentanil (dosage of",
+      "finish_reason": "stop",
+      "prompt_tokens": 1712,
+      "completion_tokens": 15,
+      "request_sha256": "2de85d9ba4ad7a6da1af6f9a9277f561ef3bb651f421a8626ae54d31bc51297d"
+    },
+    {
+      "index": 37,
+      "prediction": "and peripheral oxygen saturation (SpO2) were constantly",
+      "finish_reason": "stop",
+      "prompt_tokens": 1709,
+      "completion_tokens": 12,
+      "request_sha256": "6d3cd7276dd33a24391c302ae5478bcf746dd2a3b25d9e22d6ca9e9d4da48a81"
+    },
+    {
+      "index": 38,
+      "prediction": "Glycated haemoglobin (HbA1c) strongly associates with",
+      "finish_reason": "stop",
+      "prompt_tokens": 1712,
+      "completion_tokens": 18,
+      "request_sha256": "114b3089e0885f2812f826cae54892adcfafac588ac89013a851cc4eaab923e6"
+    },
+    {
+      "index": 39,
+      "prediction": "were spiked with 16.3 μg of the internal standard (ISTD)",
+      "finish_reason": "stop",
+      "prompt_tokens": 1715,
+      "completion_tokens": 19,
+      "request_sha256": "67e48cd0472a5653d0350e45187fe610491cea67de79489f7b73d640f9aa8aff"
+    },
+    {
+      "index": 40,
+      "prediction": "and peripheral oxygen saturation (SpO2) were constantly",
+      "finish_reason": "stop",
+      "prompt_tokens": 1709,
+      "completion_tokens": 12,
+      "request_sha256": "f5eb697ffd3f80f1ed712ba04a6d33598602e065538f7b35ae54659584388798"
+    },
+    {
+      "index": 41,
+      "prediction": "ing diarrhoea, respiratory infections, and skin diseases,",
+      "finish_reason": "stop",
+      "prompt_tokens": 1757,
+      "completion_tokens": 13,
+      "request_sha256": "8fc41b818b1dfbfcff44fbefe232519d9ec3b1edaf44321c34c56865635cb751"
+    },
+    {
+      "index": 42,
+      "prediction": "complications [4–7], making glycaemic control crucial.",
+      "finish_reason": "stop",
+      "prompt_tokens": 1710,
+      "completion_tokens": 15,
+      "request_sha256": "c8cdf68bcb06b3554009732d0c847736c2be203cc37b575554601a77d75349f7"
+    },
+    {
+      "index": 43,
+      "prediction": "50 μg, followed by 3 × 25 μg), dose B (first administration",
+      "finish_reason": "stop",
+      "prompt_tokens": 1763,
+      "completion_tokens": 22,
+      "request_sha256": "32f90fd3810beb4923386fcbf3ac2b9cd0049782428014a90b2f5949518aadb9"
+    },
+    {
+      "index": 44,
+      "prediction": "and short-acting opioids (e.g., alfentanil or fentanyl) are",
+      "finish_reason": "stop",
+      "prompt_tokens": 1715,
+      "completion_tokens": 19,
+      "request_sha256": "19a088d01f297a8880647463d665a8fa6d381e20a347227bf20e4eb51ee9b2d5"
+    },
+    {
+      "index": 45,
+      "prediction": "fasting C-peptide, glycated hemoglobin (HbA1c),",
+      "finish_reason": "stop",
+      "prompt_tokens": 1761,
+      "completion_tokens": 18,
+      "request_sha256": "03f90d9b6553e3039a677df0be7aaefaa741228be4ea95426fc640abf63b399f"
+    },
+    {
+      "index": 46,
+      "prediction": "Daycare centres in Ile-Ife, Nigeria, typically operate",
+      "finish_reason": "stop",
+      "prompt_tokens": 1755,
+      "completion_tokens": 14,
+      "request_sha256": "7eae3529009878d2ffd9e8d8e56062f55fb16b87ed5a31884aede6adc371aebd"
+    },
+    {
+      "index": 47,
+      "prediction": "Type 1 diabetes (T1D) is a chronic autoimmune disease",
+      "finish_reason": "stop",
+      "prompt_tokens": 1756,
+      "completion_tokens": 15,
+      "request_sha256": "77fb07f0b3b237bc06691dd272be97f60cd99ceb8f380f958f0edaa6b2bca256"
+    },
+    {
+      "index": 48,
+      "prediction": "concentrations with half-maximal killing effect (EC₅₀). Model",
+      "finish_reason": "stop",
+      "prompt_tokens": 1756,
+      "completion_tokens": 18,
+      "request_sha256": "3430ed64f9cb9d8129bd1775f7956eddc401ea6bd4a89a584f202d22655e0809"
+    },
+    {
+      "index": 49,
+      "prediction": "50 μg, followed by 3 × 25 μg), dose B (first administration",
+      "finish_reason": "stop",
+      "prompt_tokens": 1764,
+      "completion_tokens": 22,
+      "request_sha256": "61b0e658cd5cc42acbe1442a8a07527ca0f287ec7bd9d8837836164e92169a21"
+    },
+    {
+      "index": 50,
+      "prediction": "risk of bacterial infections in daycare centres. These",
+      "finish_reason": "stop",
+      "prompt_tokens": 1752,
+      "completion_tokens": 10,
+      "request_sha256": "70828150b26a4db45864b2e0609cb17d769618ff100fe9f46ebe61f03d15d83b"
+    },
+    {
+      "index": 51,
+      "prediction": "comes in T2D is glycaemic control, with glycated haemoglobin (HbA1c) representing a reliable measure of",
+      "finish_reason": "stop",
+      "prompt_tokens": 1773,
+      "completion_tokens": 30,
+      "request_sha256": "01e96cca4b736e76fa4afd595b917248f87e6563eba1dd0292cea99ad98be58f"
+    },
+    {
+      "index": 52,
+      "prediction": "cal response at day 28 (ACPR28), with ACPR28 of 70.8%,",
+      "finish_reason": "stop",
+      "prompt_tokens": 1768,
+      "completion_tokens": 26,
+      "request_sha256": "631e8e784b18951809148bf97938b0a1f5f687a6c674a62cd10d781f83fcf6b3"
+    },
+    {
+      "index": 53,
+      "prediction": "measurement > 48 mmol/mol (6.5%), 4) any prescription for",
+      "finish_reason": "stop",
+      "prompt_tokens": 1761,
+      "completion_tokens": 20,
+      "request_sha256": "36412c5ab6e35232900e5b259cd5b3711b2cd8da68368d10ad40ad7be50b4517"
+    },
+    {
+      "index": 54,
+      "prediction": "randomised in a 1:1 ratio to the assigned group using a",
+      "finish_reason": "stop",
+      "prompt_tokens": 1757,
+      "completion_tokens": 16,
+      "request_sha256": "63e9ed0c0c3c929608924fab9429f906b03055778e28b29e5a6d226445a7096b"
+    },
+    {
+      "index": 55,
+      "prediction": "Type 1 diabetes (T1D) is a chronic autoimmune disease",
+      "finish_reason": "stop",
+      "prompt_tokens": 1756,
+      "completion_tokens": 15,
+      "request_sha256": "73a52ad3264d768a2c97c57c4e7e1f1eed65a41a8d62a77655481feb1bc3949c"
+    },
+    {
+      "index": 56,
+      "prediction": "investigating carrageenan's effect on glycaemic traits in",
+      "finish_reason": "stop",
+      "prompt_tokens": 1754,
+      "completion_tokens": 15,
+      "request_sha256": "d5fa7b726303b96707bcfd41036b59f788b7fafaad5ef73ca401c83b1f94abae"
+    },
+    {
+      "index": 57,
+      "prediction": "single 800 mg dose of artefenomel plus piperaquine in",
+      "finish_reason": "stop",
+      "prompt_tokens": 1760,
+      "completion_tokens": 18,
+      "request_sha256": "34436d097351618aa46ef9f9f0879effad75af030570c841355cbe4c1900c5cb"
+    },
+    {
+      "index": 58,
+      "prediction": "evaluated visually and by the Kolmogorov-Smirnov test.",
+      "finish_reason": "stop",
+      "prompt_tokens": 1714,
+      "completion_tokens": 17,
+      "request_sha256": "109da3ecfaf3a569c871cd12446b4390c80114fecb2eaeaf9eea6f4467589d87"
+    },
+    {
+      "index": 59,
+      "prediction": "a pilot study of this clinical trial, we determined the ED90",
+      "finish_reason": "stop",
+      "prompt_tokens": 1711,
+      "completion_tokens": 15,
+      "request_sha256": "9852a2d3750af97a1bb1208d54b8a87e51b3a397711236b516f5a700d343b86e"
+    },
+    {
+      "index": 60,
+      "prediction": "intolerance [7] and exacerbates unfavourable effects of",
+      "finish_reason": "stop",
+      "prompt_tokens": 1754,
+      "completion_tokens": 14,
+      "request_sha256": "131183f04febdab3ce2004b49d19d415e849b29e2793db0e07bb2287ed0167aa"
+    },
+    {
+      "index": 61,
+      "prediction": "with uncomplicated P. falciparum malaria (predomi-",
+      "finish_reason": "stop",
+      "prompt_tokens": 1758,
+      "completion_tokens": 16,
+      "request_sha256": "87d9e5eea90bc92ed0c4b74155db5087be5ed7e2b1f7b22e5bc992ad18715acb"
+    },
+    {
+      "index": 62,
+      "prediction": "pairs, and the MUC1, TNF-α, IL-6, IL-8 and IL-1β levels",
+      "finish_reason": "stop",
+      "prompt_tokens": 1769,
+      "completion_tokens": 27,
+      "request_sha256": "9a159c992754591524b195b5e10babeecb591713b2a9ec1cd0dedaa3e5eb40e1"
+    },
+    {
+      "index": 63,
+      "prediction": "BRCA2 mutation, all of whom were gBRCA1wt. Details",
+      "finish_reason": "stop",
+      "prompt_tokens": 1759,
+      "completion_tokens": 17,
+      "request_sha256": "8c1871ab31fd0847143a9339b495e61f5575672daff1a2b2517b66b9ff57ff50"
+    },
+    {
+      "index": 64,
+      "prediction": "(GP) every 3–6 months in individuals with T2D [11].",
+      "finish_reason": "stop",
+      "prompt_tokens": 1761,
+      "completion_tokens": 20,
+      "request_sha256": "c416468f608d65e959fb9d8299242776e052a66132b2dd3d9edc7367b4f3c7f1"
+    },
+    {
+      "index": 65,
+      "prediction": "ducted on patients with BRCA1-like tumors.",
+      "finish_reason": "stop",
+      "prompt_tokens": 1754,
+      "completion_tokens": 11,
+      "request_sha256": "c0da0c8c0e5c9e0b95827fbe854b229b1c601b4abd876ac964403074024f701c"
+    },
+    {
+      "index": 66,
+      "prediction": "focussed on a single aspect: temperature. The effect of",
+      "finish_reason": "stop",
+      "prompt_tokens": 1756,
+      "completion_tokens": 14,
+      "request_sha256": "749746c89be94d4f0f326885ed8de6a7ebecc0cd9861a5e67b887a731e49590d"
+    },
+    {
+      "index": 67,
+      "prediction": "was to be postponed until the temperature was < 37.1 °C.",
+      "finish_reason": "stop",
+      "prompt_tokens": 1759,
+      "completion_tokens": 18,
+      "request_sha256": "a4fc6169f4a0dbaa51d5787847a87cc869226ce7b20c1d9fb650b6971ac47b23"
+    },
+    {
+      "index": 68,
+      "prediction": "cine IV (Endocrinology and Diabetology), Tubingen,",
+      "finish_reason": "stop",
+      "prompt_tokens": 1757,
+      "completion_tokens": 16,
+      "request_sha256": "4c94b68f6f00f393bed8a54e172bf9edf92543a1c722d85a41f2aced97cb2243"
+    },
+    {
+      "index": 69,
+      "prediction": "two intrusive memories in the week prior to enrolment.",
+      "finish_reason": "stop",
+      "prompt_tokens": 1755,
+      "completion_tokens": 12,
+      "request_sha256": "c4871add4440c0b59012daaec7474ad26e96ecbde7dc74b5b869cd16402761f9"
+    },
+    {
+      "index": 70,
+      "prediction": "measurement > 48 mmol/mol (6.5%), 4) any prescription for",
+      "finish_reason": "stop",
+      "prompt_tokens": 1762,
+      "completion_tokens": 20,
+      "request_sha256": "c72287abd3007db697be6d2187f920ab43d12b6e989f13bdf660ee660d1b492f"
+    },
+    {
+      "index": 71,
+      "prediction": "heart rate (HR), electrocardiogram (ECG), end-tidal CO2,",
+      "finish_reason": "stop",
+      "prompt_tokens": 1717,
+      "completion_tokens": 20,
+      "request_sha256": "d432895dd98e7563d871e57975d1c0772abc2f0c6eb12b66d03ca46f241a0b83"
+    },
+    {
+      "index": 72,
+      "prediction": "reaches 16.6 in DR3/DR4 heterozygote individuals) [11].",
+      "finish_reason": "stop",
+      "prompt_tokens": 1763,
+      "completion_tokens": 24,
+      "request_sha256": "aba9386c85e509e0341dbc89db30cccaeb0c155dec5a5f511544c9c0de963beb"
+    },
+    {
+      "index": 73,
+      "prediction": "adjuvant (alum) at a concentration of 500 μg/mL.",
+      "finish_reason": "stop",
+      "prompt_tokens": 1760,
+      "completion_tokens": 20,
+      "request_sha256": "299f9971742860810ef8a3fbf9c4566f126ceed45417944f63d6bc6449ac15f2"
+    },
+    {
+      "index": 74,
+      "prediction": "expressed by the insulin-producing β-cells in the pancreas. This leads to β-cell destruction, decline in endog-",
+      "finish_reason": "stop",
+      "prompt_tokens": 1769,
+      "completion_tokens": 27,
+      "request_sha256": "fce3d6c88c79b0e2d728cfc3dc3de41924509212e0217e4d1a953db9f0974f1b"
+    },
+    {
+      "index": 75,
+      "prediction": "in patients at a growth rate of 0.048 h⁻¹ (equivalent to a",
+      "finish_reason": "stop",
+      "prompt_tokens": 1763,
+      "completion_tokens": 22,
+      "request_sha256": "f7a91864444375624702615a6509c660ecaa3867fc645ad6015aa147e7768d1a"
+    },
+    {
+      "index": 76,
+      "prediction": "transmission of P. falciparum that varies with temperature, humidity and rainfall. The modelling framework",
+      "finish_reason": "stop",
+      "prompt_tokens": 1768,
+      "completion_tokens": 23,
+      "request_sha256": "16930d03227d533618c91a206ad395fcd0263c6cbb9435b051f8333169cba807"
+    },
+    {
+      "index": 77,
+      "prediction": "transmission of P. falciparum that varies with temperature, humidity and rainfall. The modelling framework",
+      "finish_reason": "stop",
+      "prompt_tokens": 1767,
+      "completion_tokens": 23,
+      "request_sha256": "086d3b6f790538afb00827cc94c45fba04680ac8436f8d9c51a07d6ed4a95049"
+    },
+    {
+      "index": 78,
+      "prediction": "single 800 mg dose of artefenomel plus piperaquine in",
+      "finish_reason": "stop",
+      "prompt_tokens": 1760,
+      "completion_tokens": 18,
+      "request_sha256": "c59f87eef835b211c7390a5ff2f8d284ea4519bd27ac03dede7dec1af0825d01"
+    },
+    {
+      "index": 79,
+      "prediction": "electronic data collection platform SMART-TRIAL (web-based computer-generated allocation). Block randomi-",
+      "finish_reason": "stop",
+      "prompt_tokens": 1763,
+      "completion_tokens": 21,
+      "request_sha256": "e745505af6fec162e8fea58539da682c9f8bf3315dc4060581dcaefeb0ab2769"
+    },
+    {
+      "index": 80,
+      "prediction": "a pilot study of this clinical trial, we determined the ED90",
+      "finish_reason": "stop",
+      "prompt_tokens": 1711,
+      "completion_tokens": 15,
+      "request_sha256": "5fca76522ba4d27b14bc407b7fcde86773ff549c73f34cb4ed31ed0ffd86a29a"
+    },
+    {
+      "index": 81,
+      "prediction": "BRCA2 versus BRCA1 mutations with breast cancer",
+      "finish_reason": "stop",
+      "prompt_tokens": 1753,
+      "completion_tokens": 12,
+      "request_sha256": "07f860957d43044cd1695ed1c41a3e4d86084bc0bc2291e51e5252cbba847f82"
+    },
+    {
+      "index": 82,
+      "prediction": "The MUC1 and TNF-α protein levels was assessed using Pearson’s correlation coefficient analysis.",
+      "finish_reason": "stop",
+      "prompt_tokens": 1764,
+      "completion_tokens": 21,
+      "request_sha256": "14c632ea06033a0121121793a234cbc4149263eb27c8142805e25a75ec141d1f"
+    },
+    {
+      "index": 83,
+      "prediction": "cine IV (Endocrinology and Diabetology), Tübingen,",
+      "finish_reason": "stop",
+      "prompt_tokens": 1759,
+      "completion_tokens": 18,
+      "request_sha256": "57113bf4dc4e307d854eb687ebe0d84a6100306a4043367892e333ad79784f34"
+    },
+    {
+      "index": 84,
+      "prediction": "a These characteristics were imbalanced across treatment arms",
+      "finish_reason": "stop",
+      "prompt_tokens": 1752,
+      "completion_tokens": 10,
+      "request_sha256": "00dbc8b62ee329bb2937673b1f45c98352eecbca83f836d344871fb3def56ce9"
+    },
+    {
+      "index": 85,
+      "prediction": "In RSV-infected A549 cells, increased MUC1 levels are",
+      "finish_reason": "stop",
+      "prompt_tokens": 1759,
+      "completion_tokens": 18,
+      "request_sha256": "7e0652a07d49ba89c05d4c19c975a18cbeda8af9fa972344d56f7c7cb23ab8a1"
+    },
+    {
+      "index": 86,
+      "prediction": "Coadministration of artefenomel with piperaquine",
+      "finish_reason": "stop",
+      "prompt_tokens": 1756,
+      "completion_tokens": 14,
+      "request_sha256": "022e008ca327aeddc6f7bf597a269da179844a0d2ff0e377c3116c668096f219"
+    },
+    {
+      "index": 87,
+      "prediction": "children with RSV-associated ALRIs. Tumour necrosis factor alpha (TNF-α) is the key regulator of MUC1 expression",
+      "finish_reason": "stop",
+      "prompt_tokens": 1773,
+      "completion_tokens": 32,
+      "request_sha256": "7c918c819380136250347ea07bc215ecbaf5110e8e7727a35fc6e250ea76d27b"
+    },
+    {
+      "index": 88,
+      "prediction": "PKA/NF-κB signalling pathway in TNF-α-induced",
+      "finish_reason": "stop",
+      "prompt_tokens": 1757,
+      "completion_tokens": 16,
+      "request_sha256": "eb0d387ef96b29a210f180d6b4679711253fdd047b3c6b8194b97d832e7185cd"
+    },
+    {
+      "index": 89,
+      "prediction": "BRCA2 versus BRCA1 mutations with breast cancer",
+      "finish_reason": "stop",
+      "prompt_tokens": 1753,
+      "completion_tokens": 12,
+      "request_sha256": "95f49346b1a57acc171b88a7c3552a53ef7d2b54cddbb380ed26700394ffcaae"
+    },
+    {
+      "index": 90,
+      "prediction": "Number of autoantibodies against GAD65, IA-2, or ZnTb, n (%)a",
+      "finish_reason": "stop",
+      "prompt_tokens": 1766,
+      "completion_tokens": 26,
+      "request_sha256": "ad8e9e9641b391dd00ae8e579959c6403c71d578db8838a41bce0bab473b4a06"
+    },
+    {
+      "index": 91,
+      "prediction": "comes in T2D is glycaemic control, with glycated hae- moglobin (HbA1c) representing a reliable measure of",
+      "finish_reason": "stop",
+      "prompt_tokens": 1774,
+      "completion_tokens": 33,
+      "request_sha256": "40c918e224f10f62976f5770cac5b3fc3421d3a3cae8365abd4acf5e0d5dd187"
+    },
+    {
+      "index": 92,
+      "prediction": "0.873 ± 0.342",
+      "finish_reason": "stop",
+      "prompt_tokens": 1756,
+      "completion_tokens": 13,
+      "request_sha256": "66712e932d818341bfdc0129c62d9b2a019066c8c88c155811187405ea5420e1"
+    },
+    {
+      "index": 93,
+      "prediction": "both gBRCA1m and sBRCA1m status: 25.0% (105/420)",
+      "finish_reason": "stop",
+      "prompt_tokens": 1772,
+      "completion_tokens": 30,
+      "request_sha256": "05d677d944bcc64390a6dfb210f0a7059941269a2c32ed47e7dae4fa88e9557e"
+    },
+    {
+      "index": 94,
+      "prediction": "on how TNF-α induced MUC1 over-expression in A549",
+      "finish_reason": "stop",
+      "prompt_tokens": 1759,
+      "completion_tokens": 18,
+      "request_sha256": "d4ebaf89fab6f5471b54a22beac33f74ae537078495d7ab68c3610ffad2eaaa1"
+    },
+    {
+      "index": 95,
+      "prediction": "by 0.025 mg/kg. If the sedation induction in a patient",
+      "finish_reason": "stop",
+      "prompt_tokens": 1715,
+      "completion_tokens": 19,
+      "request_sha256": "74cf5b7991a9def3bc715d1f4aacfbdb8a617a3371ebd630324a11a24d775dcd"
+    },
+    {
+      "index": 96,
+      "prediction": "tion), fasting C-peptide, glycated hemoglobin (HbA1c),",
+      "finish_reason": "stop",
+      "prompt_tokens": 1761,
+      "completion_tokens": 19,
+      "request_sha256": "1cd7685f5bc01abaec5e9b3bd3c18d9e770504b095856e16f18a8037b82e529c"
+    },
+    {
+      "index": 97,
+      "prediction": "remimazolam, we set the dose at 0.2 mg/kg for the first enrolled",
+      "finish_reason": "stop",
+      "prompt_tokens": 1716,
+      "completion_tokens": 22,
+      "request_sha256": "3b0c8f2c8a8cc39e999043b440a92515eb883641b240b2f7639d115dad564d1c"
+    },
+    {
+      "index": 98,
+      "prediction": "were spiked with 16.3 μg of the internal standard (ISTD)",
+      "finish_reason": "stop",
+      "prompt_tokens": 1714,
+      "completion_tokens": 19,
+      "request_sha256": "cda2fca4c994ce126949c041e7c93f293f1480fbbbdabe3237c43c4a6de277e4"
+    },
+    {
+      "index": 99,
+      "prediction": "Glycated haemoglobin (HbA1c) strongly associates with",
+      "finish_reason": "stop",
+      "prompt_tokens": 1713,
+      "completion_tokens": 18,
+      "request_sha256": "a40d724158cd67fedd8ba27a71364d0993365a3a239c30783c907a3a51c8a965"
+    },
+    {
+      "index": 100,
+      "prediction": "in patients at a growth rate of 0.048 h−1 (equivalent to a",
+      "finish_reason": "stop",
+      "prompt_tokens": 1764,
+      "completion_tokens": 22,
+      "request_sha256": "87210508ce323b81a4294bf5352b31fdf81488fb3badb0e5de79dfc44c13509d"
+    },
+    {
+      "index": 101,
+      "prediction": "electronic data collection platform SMART-TRIAL (web- based computer-generated allocation). Block randomi-",
+      "finish_reason": "stop",
+      "prompt_tokens": 1763,
+      "completion_tokens": 22,
+      "request_sha256": "1265e53ea175c7a9e447c5fd0e04ace107565c05d178d59e6f5fe4b86bd383b8"
+    },
+    {
+      "index": 102,
+      "prediction": "midazolam [9]. However, comparing remirnazolam to",
+      "finish_reason": "stop",
+      "prompt_tokens": 1713,
+      "completion_tokens": 17,
+      "request_sha256": "31da4db59c2fc4b9dac6fde3880dd36421b8b05b7ce7f3c6e5063459528eac0a"
+    },
+    {
+      "index": 103,
+      "prediction": "According to our institute protocols, alfentanil (dosage of",
+      "finish_reason": "stop",
+      "prompt_tokens": 1712,
+      "completion_tokens": 15,
+      "request_sha256": "b6130a43208f09265081830bfbe56840575738c52a161076050d8851782a2c88"
+    },
+    {
+      "index": 104,
+      "prediction": "a These characteristics were imbalanced across treatment arms",
+      "finish_reason": "stop",
+      "prompt_tokens": 1751,
+      "completion_tokens": 10,
+      "request_sha256": "56d91ea3608835845ad735285d848fcf0f6143a5a34094b8c8b0acb55949458d"
+    },
+    {
+      "index": 105,
+      "prediction": "MMTT: C-peptide normalized AUC, nmol/L",
+      "finish_reason": "stop",
+      "prompt_tokens": 1756,
+      "completion_tokens": 14,
+      "request_sha256": "c1bee395d093b6a6796aa8b61271b20b64cfab9d6b40e505d3d5a7b6e8373a80"
+    },
+    {
+      "index": 106,
+      "prediction": "β-cells, leading to insulin deficiency [1]. Type 1 diabetes",
+      "finish_reason": "stop",
+      "prompt_tokens": 1713,
+      "completion_tokens": 16,
+      "request_sha256": "96f39306ab3557f79c2e9b3788337c11cc65f9981be9c1836fb66ad8f7cdc3e2"
+    },
+    {
+      "index": 107,
+      "prediction": "was censored at the incidence of second primary tumors,",
+      "finish_reason": "stop",
+      "prompt_tokens": 1753,
+      "completion_tokens": 12,
+      "request_sha256": "827118fe1d33033078063978b833c41d654cdba9140139037790ce17d25d8049"
+    },
+    {
+      "index": 108,
+      "prediction": "BRCA1 mRNA expression levels.",
+      "finish_reason": "stop",
+      "prompt_tokens": 1749,
+      "completion_tokens": 8,
+      "request_sha256": "aa1d20a94a6ac5c57319a19577c29e6b04990c0425afd0bc14552b9322557b4d"
+    },
+    {
+      "index": 109,
+      "prediction": "Daycare centres in Ile-Ife, Nigeria, typically operate",
+      "finish_reason": "stop",
+      "prompt_tokens": 1756,
+      "completion_tokens": 14,
+      "request_sha256": "ccba096a44c3b97a295e9fe47f0e6a4bafd43b3b94594ff6df7bda11f03e314b"
+    },
+    {
+      "index": 110,
+      "prediction": "evaluated visually and by the Kolmogorov-Smirnov test.",
+      "finish_reason": "stop",
+      "prompt_tokens": 1714,
+      "completion_tokens": 17,
+      "request_sha256": "68f2a3c380c981ff7aa810405a14dd14c9f9379e26ac8a32e2112a0fd8a0b0bd"
+    },
+    {
+      "index": 111,
+      "prediction": "on how TNF-α induced MUC1 over-expression in A549",
+      "finish_reason": "stop",
+      "prompt_tokens": 1759,
+      "completion_tokens": 18,
+      "request_sha256": "f1a68c5fcfc2fff5cc403b5fda6fc7835b408d07ba7ec2ceca448e11b99ea0a5"
+    },
+    {
+      "index": 112,
+      "prediction": "(ISPAD) recommend multifaceted care for paediatric type",
+      "finish_reason": "stop",
+      "prompt_tokens": 1710,
+      "completion_tokens": 13,
+      "request_sha256": "912d3c551723178fced2910fe03d8e8f3d9c123a60cf0e2bf3d53bd753df086a"
+    },
+    {
+      "index": 113,
+      "prediction": "activation, we explored the role of the NF-kB signalling",
+      "finish_reason": "stop",
+      "prompt_tokens": 1754,
+      "completion_tokens": 13,
+      "request_sha256": "1ae2f3196effcb7d279e1793f4a47e2e44f6586994615574109cffb43ea576a5"
+    },
+    {
+      "index": 114,
+      "prediction": "10 μg/kg; Yichang Renfu Pharmaceutical Co., Ltd.) was",
+      "finish_reason": "stop",
+      "prompt_tokens": 1716,
+      "completion_tokens": 18,
+      "request_sha256": "80adb8b587327448eece336f7829b99492e74bd51f2436736d4ec55997e236ab"
+    },
+    {
+      "index": 115,
+      "prediction": "dose was lowered by 0.025 mg/kg (probability: b=0.11)",
+      "finish_reason": "stop",
+      "prompt_tokens": 1721,
+      "completion_tokens": 24,
+      "request_sha256": "eddbf29059694657113806f948e65e85000ba63d5ecf192ecab6f7d202e114f6"
+    },
+    {
+      "index": 116,
+      "prediction": "for uncomplicated Plasmodium falciparum malaria,",
+      "finish_reason": "stop",
+      "prompt_tokens": 1756,
+      "completion_tokens": 15,
+      "request_sha256": "abfbbaa2efee75825d1f9a39829f2c8019c87b022c2bdd19398130c8503871b4"
+    },
+    {
+      "index": 117,
+      "prediction": "(GP) every 3–6 months in individuals with T2D [11].",
+      "finish_reason": "stop",
+      "prompt_tokens": 1761,
+      "completion_tokens": 20,
+      "request_sha256": "9b932c1d9da3c246f91b375e008212968e56ec6a81944845e391eb89cd8e1514"
+    },
+    {
+      "index": 118,
+      "prediction": "BRCA2 mutation, all of whom were gBRCA1wt. Details",
+      "finish_reason": "stop",
+      "prompt_tokens": 1759,
+      "completion_tokens": 17,
+      "request_sha256": "165b348c46fcbb119605b507baec33e4e0ea533566f8a823f8e56009d4b73c48"
+    },
+    {
+      "index": 119,
+      "prediction": "Number of autoantibodies against GAD65, IA-2, or ZnT8, n (%)a",
+      "finish_reason": "stop",
+      "prompt_tokens": 1767,
+      "completion_tokens": 26,
+      "request_sha256": "eab9ec12a3ac25f0bd2784bd2e4c7795153ae04ee31dd46b60867af50745687b"
+    },
+    {
+      "index": 120,
+      "prediction": "similar issues, with bacterial pathogens such as Staphy- lococcus aureus and Escherichia coli commonly detected",
+      "finish_reason": "stop",
+      "prompt_tokens": 1766,
+      "completion_tokens": 25,
+      "request_sha256": "27dae367b9983d1c6d754caf92d9d8296a49093a2c6b0fa99ece96ec12db5d9a"
+    },
+    {
+      "index": 121,
+      "prediction": "long-term glycemia. Elevated and more variable HbA1c",
+      "finish_reason": "stop",
+      "prompt_tokens": 1756,
+      "completion_tokens": 15,
+      "request_sha256": "09b1d2098b4855b2c9c1db7e14609ad19a28b795a6ee0cae1f9928827b756a51"
+    },
+    {
+      "index": 122,
+      "prediction": "expressed by the insulin-producing β-cells in the pancreas. This leads to β-cell destruction, decline in endog-",
+      "finish_reason": "stop",
+      "prompt_tokens": 1769,
+      "completion_tokens": 27,
+      "request_sha256": "701d9ec06435e885ba5f9aca7bef66a9ab73832d4df6f0ccde499d3838ed475b"
+    },
+    {
+      "index": 123,
+      "prediction": "MMTT: C-peptide Cmax, nmol/L",
+      "finish_reason": "stop",
+      "prompt_tokens": 1755,
+      "completion_tokens": 13,
+      "request_sha256": "b626c6dfbb14d40746b70dee26575005303e08fb3af91f4695d0ea0a8a2fb433"
+    },
+    {
+      "index": 124,
+      "prediction": "similar issues, with bacterial pathogens such as Staphy-lococcus aureus and Escherichia coli commonly detected",
+      "finish_reason": "stop",
+      "prompt_tokens": 1765,
+      "completion_tokens": 25,
+      "request_sha256": "e89eab9bf9bd9ce795ff09e1750771da1e02becb02798f93f2138ae6c1c39ac5"
+    },
+    {
+      "index": 125,
+      "prediction": "cal response at day 28 (ACPR28), with ACPR28 of 70.8%,",
+      "finish_reason": "stop",
+      "prompt_tokens": 1768,
+      "completion_tokens": 26,
+      "request_sha256": "0ce2920a8e39a1f93ccc1c6d4ddd93618fbe9b59966aae30733074c8bb4823ad"
+    },
+    {
+      "index": 126,
+      "prediction": "BRCA1 mRNA expression levels.",
+      "finish_reason": "stop",
+      "prompt_tokens": 1750,
+      "completion_tokens": 8,
+      "request_sha256": "8d0ff6e0a4bcf6e7e3140319fc26b2a6be214b8f372872d2b587827120ff33f3"
+    },
+    {
+      "index": 127,
+      "prediction": "complications [4–7], making glycaemic control crucial.",
+      "finish_reason": "stop",
+      "prompt_tokens": 1710,
+      "completion_tokens": 15,
+      "request_sha256": "ea7b22b3587ad2d5742b55979c27dae629d42c2fe9de92f976d89504b96fc045"
+    },
+    {
+      "index": 128,
+      "prediction": "(ISPAD) recommend multifaceted care for paediatric type",
+      "finish_reason": "stop",
+      "prompt_tokens": 1712,
+      "completion_tokens": 13,
+      "request_sha256": "abd7bf7c8689c701bc044c65bd86e9b09b0e91b7f7f03cc2271571f08112747e"
+    },
+    {
+      "index": 129,
+      "prediction": "IMCY-0098 dose B (n = 9)",
+      "finish_reason": "stop",
+      "prompt_tokens": 1751,
+      "completion_tokens": 16,
+      "request_sha256": "15f7847fff167ac8ee91e09e74b6a56f60c6304c71b27d124e894d3a2ab3bbd1"
+    },
+    {
+      "index": 130,
+      "prediction": "(HR) for BRCA1 status on OS and DRFS were calculated",
+      "finish_reason": "stop",
+      "prompt_tokens": 1757,
+      "completion_tokens": 16,
+      "request_sha256": "3f9eab7ba4bbf77e3d32dcf571cc43396f2adb4eacf343dc8ece1e93a685cf24"
+    },
+    {
+      "index": 131,
+      "prediction": "The MUC1 and TNF-α protein levels was assessed using Pearson’s correlation coefficient analysis.",
+      "finish_reason": "stop",
+      "prompt_tokens": 1763,
+      "completion_tokens": 21,
+      "request_sha256": "a0f36fec45396a95f078443889e097d0df57f15f8c0ca8f8b3e4dea4d1f37dbb"
+    },
+    {
+      "index": 132,
+      "prediction": "randomised, double-blind cross-over study to test the",
+      "finish_reason": "stop",
+      "prompt_tokens": 1752,
+      "completion_tokens": 12,
+      "request_sha256": "23cbfefe6e94efe3e3f885abc021a3569e18eaace7417af6dec16d886e83966f"
+    },
+    {
+      "index": 133,
+      "prediction": "10 mg/kg; Yichang Renfu Pharmaceutical Co., Ltd.) was",
+      "finish_reason": "stop",
+      "prompt_tokens": 1715,
+      "completion_tokens": 17,
+      "request_sha256": "429c21dcca0582ab35d0355d7385bf96641191e0fc2eb9e2ba1f8504750b4a6a"
+    },
+    {
+      "index": 134,
+      "prediction": "In RSV-infected A549 cells, increased MUC1 levels are",
+      "finish_reason": "stop",
+      "prompt_tokens": 1758,
+      "completion_tokens": 18,
+      "request_sha256": "5ebe33c99f2afb110243d3b0f3797898e162ad31f7cf12e412bf0f1e4abb1029"
+    },
+    {
+      "index": 135,
+      "prediction": "pairs, and the MUC1, TNF-α, IL-6, IL-8 and IL-1β levels",
+      "finish_reason": "stop",
+      "prompt_tokens": 1769,
+      "completion_tokens": 27,
+      "request_sha256": "b7b1219d35b34c1ed6bac7cc515142718c850563e8f5ddbeb0063631729095cc"
+    },
+    {
+      "index": 136,
+      "prediction": "Patients allocated to receive IMCY-0098 were sequentially enrolled to receive dose A (first administration",
+      "finish_reason": "stop",
+      "prompt_tokens": 1766,
+      "completion_tokens": 22,
+      "request_sha256": "550dfdfb411dbc67e752e5bc02a9276d2de60ed0ef58da0d04fd7704811ba80c"
+    },
+    {
+      "index": 137,
+      "prediction": "and its abbreviation, glycated haemoglobin or HbA1c",
+      "finish_reason": "stop",
+      "prompt_tokens": 1713,
+      "completion_tokens": 16,
+      "request_sha256": "8f05119c3e4ae17f35e386bde7cd33ba77de5f1291ee55bc00ca388b0a3be58f"
+    },
+    {
+      "index": 138,
+      "prediction": "by 0.025 mg/kg. If the sedation induction in a patient",
+      "finish_reason": "stop",
+      "prompt_tokens": 1716,
+      "completion_tokens": 19,
+      "request_sha256": "6c13a8cccd41db3d63509fd2e346ee34d8d88ed32e3a642631cc782a872e9044"
+    },
+    {
+      "index": 139,
+      "prediction": "artefenomel combined with 450 mg of DSM265 would",
+      "finish_reason": "stop",
+      "prompt_tokens": 1760,
+      "completion_tokens": 19,
+      "request_sha256": "edef186bf7b4506ed6a704e069464db62b9ed27ff4de05c0eb694871d5ac6439"
+    },
+    {
+      "index": 140,
+      "prediction": "both gBRCA1m and sBRCA1m status: 25.0% (105/420)",
+      "finish_reason": "stop",
+      "prompt_tokens": 1771,
+      "completion_tokens": 30,
+      "request_sha256": "d9199acd485677a9740551648d7c8140b86eb1bbe3294fd2f89f0e10c3ad5c72"
+    },
+    {
+      "index": 141,
+      "prediction": "PKA/NF-kB signalling pathway in TNF-α-induced",
+      "finish_reason": "stop",
+      "prompt_tokens": 1756,
+      "completion_tokens": 15,
+      "request_sha256": "03c5b2af6b975372b4d50cc2b87e4c779e0a09228f005fb2eada52227666d145"
+    },
+    {
+      "index": 142,
+      "prediction": "[HbA1c] value < 6.0% (42 mmol/mol) and fasting glucose",
+      "finish_reason": "stop",
+      "prompt_tokens": 1723,
+      "completion_tokens": 24,
+      "request_sha256": "9c3cb9fa73074cfac845038fd044be94899e5bece447ef905cfdc1c2c00205e1"
+    },
+    {
+      "index": 143,
+      "prediction": "Co-administration of artefenomel with piperaquine",
+      "finish_reason": "stop",
+      "prompt_tokens": 1755,
+      "completion_tokens": 13,
+      "request_sha256": "51ec3fd130bee52895a30d242bc8c4d765b56ba920eef84eea36c35037ff55a7"
+    },
+    {
+      "index": 144,
+      "prediction": "was censored at the incidence of second primary tumors,",
+      "finish_reason": "stop",
+      "prompt_tokens": 1756,
+      "completion_tokens": 12,
+      "request_sha256": "b2e324736e2fb12b75c5d1b6409a875364a6938cb94369e12e36185f273b4157"
+    },
+    {
+      "index": 145,
+      "prediction": "had experienced at least two intrusive memories in the week prior to enrolment.",
+      "finish_reason": "stop",
+      "prompt_tokens": 1753,
+      "completion_tokens": 16,
+      "request_sha256": "cbd8496fa87b51cfb746ae2f2ef5a58ecfdeb33d5a6b561123c00aca4e6931f6"
+    },
+    {
+      "index": 146,
+      "prediction": "ance half-lives of 4.1 h to 5.6 h following single doses of",
+      "finish_reason": "stop",
+      "prompt_tokens": 1762,
+      "completion_tokens": 21,
+      "request_sha256": "14be1e6af72da410c704c0404c31685199747ed23ff0cbed84bd2dc3b80cb583"
+    },
+    {
+      "index": 147,
+      "prediction": "computerised randomisation tool implemented in the",
+      "finish_reason": "stop",
+      "prompt_tokens": 1752,
+      "completion_tokens": 9,
+      "request_sha256": "61ce9565855f39b30b10d9e3748c322c74e07d58e8cf2a7f585a989c4275f905"
+    },
+    {
+      "index": 148,
+      "prediction": "[HbA1c] value < 6.0% (42 mmol/mol) and fasting glucose",
+      "finish_reason": "stop",
+      "prompt_tokens": 1721,
+      "completion_tokens": 24,
+      "request_sha256": "0e2700d318f535e7589c5f4f9fc4102f1d1570312bce860bc4df29874463af2f"
+    },
+    {
+      "index": 149,
+      "prediction": "long-term glycemia. Elevated and more variable HbA1c",
+      "finish_reason": "stop",
+      "prompt_tokens": 1756,
+      "completion_tokens": 15,
+      "request_sha256": "be70093a64cab1a123f13ef95044f564bc526f0b04b56a6a55e6e6bbea5e2a6f"
+    },
+    {
+      "index": 150,
+      "prediction": "randomised in a 1:1 ratio to the assigned group using a",
+      "finish_reason": "stop",
+      "prompt_tokens": 1758,
+      "completion_tokens": 16,
+      "request_sha256": "3eb33159fe2ec67f99a68d10fa0e308ca9650cae66d75f215a2ec31373171a9b"
+    },
+    {
+      "index": 151,
+      "prediction": "BMI, kg/m², mean ± SD",
+      "finish_reason": "stop",
+      "prompt_tokens": 1751,
+      "completion_tokens": 10,
+      "request_sha256": "6b9f7d60246221f6494b1c08782858c7e4ea86a9d3661178dd8fe75af6271468"
+    },
+    {
+      "index": 152,
+      "prediction": "computerised randomisation tool implemented in the",
+      "finish_reason": "stop",
+      "prompt_tokens": 1751,
+      "completion_tokens": 9,
+      "request_sha256": "e9cebef16835d9e0de251bfc22fc1f6e0ed612b50d30006c1f01adf9c4d71a84"
+    },
+    {
+      "index": 153,
+      "prediction": "This was a randomised controlled trial with two parallel arms designed to compare the efficacy of a remotely-",
+      "finish_reason": "stop",
+      "prompt_tokens": 1766,
+      "completion_tokens": 21,
+      "request_sha256": "446ef5b8c35179b29c8ea3a2338d6691ec0329cadc9c69c04e2f4342b039355e"
+    },
+    {
+      "index": 154,
+      "prediction": "MMTT: C-peptide C<sub>max</sub>, nmol/L",
+      "finish_reason": "stop",
+      "prompt_tokens": 1756,
+      "completion_tokens": 18,
+      "request_sha256": "4cb2c337eee4e030912d6a59cde8d4e680ffc7265256a65f61e1fec1d6b7a39e"
+    },
+    {
+      "index": 155,
+      "prediction": "correlated with HbA1c changes [24].",
+      "finish_reason": "stop",
+      "prompt_tokens": 1754,
+      "completion_tokens": 14,
+      "request_sha256": "b342d6917682a01e0b68f80a28d273a1a0a834a1c6a0763ace1bdce22b2ba4d1"
+    },
+    {
+      "index": 156,
+      "prediction": "sequential method (BCD-UDM) (Fig. 1).",
+      "finish_reason": "stop",
+      "prompt_tokens": 1714,
+      "completion_tokens": 16,
+      "request_sha256": "cafeb53b521a229846910e4276bfe658cd5ca9cba6cf1023967d419e24cbde65"
+    },
+    {
+      "index": 157,
+      "prediction": "(HR) for BRCA1 status on OS and DRFS were calculated",
+      "finish_reason": "stop",
+      "prompt_tokens": 1758,
+      "completion_tokens": 16,
+      "request_sha256": "ab7d96e1b8033ac7197ce6101c0fa664f7d9c724f894c49f25a142a150e48f38"
+    },
+    {
+      "index": 158,
+      "prediction": "ing diarrhoea, respiratory infections, and skin diseases,",
+      "finish_reason": "stop",
+      "prompt_tokens": 1754,
+      "completion_tokens": 13,
+      "request_sha256": "b09cce4eb0f447e2674f3dbb23bbc7f1d6702bba8fa74f1843ea894a37b433c8"
+    },
+    {
+      "index": 159,
+      "prediction": "investigating carrageenan’s effect on glycaemic traits in",
+      "finish_reason": "stop",
+      "prompt_tokens": 1755,
+      "completion_tokens": 15,
+      "request_sha256": "35bd66db94c7fbc78228ed75f677ced1e956ee0babf8c69e1203e9f0aba2a4b4"
+    },
+    {
+      "index": 160,
+      "prediction": "concentrations with half-maximal killing effect (EC₅₀). Model",
+      "finish_reason": "stop",
+      "prompt_tokens": 1756,
+      "completion_tokens": 18,
+      "request_sha256": "be52610aa329bc563b4f21a85a5b2aa94ae2c60df52d2d9a76336d4b06229edf"
+    }
+  ],
+  "metrics": {
+    "Overall": 0.7121739130434782,
+    "TrueErrorRecall": 0.65,
+    "RepairPrecision": 0.5777777777777777,
+    "PositiveRepairPrecision": 0.7123287671232876,
+    "ConservationRate": 0.7875,
+    "OverCorrectionRate": 0.2125,
+    "Pairs": 80,
+    "Fixed": 52,
+    "Preserved": 63,
+    "Changed": 90,
+    "Empty": 0,
+    "UnicodeCompatRecall": 0.65,
+    "UnicodeCompatConservation": 0.7875,
+    "FormatOnly": 0,
+    "F1": 0.7121739130434782,
+    "BothCorrect": 0.625
+  },
+  "details": [
+    {
+      "index": 1,
+      "pair": "pair25",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 2,
+      "pair": "pair63",
+      "positive": true,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 3,
+      "pair": "pair04",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 4,
+      "pair": "pair18",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 5,
+      "pair": "pair07",
+      "positive": false,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 6,
+      "pair": "pair35",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 7,
+      "pair": "pair33",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 8,
+      "pair": "pair04",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 9,
+      "pair": "pair47",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 10,
+      "pair": "pair67",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 11,
+      "pair": "pair47",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 12,
+      "pair": "pair09",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 13,
+      "pair": "pair58",
+      "positive": false,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 14,
+      "pair": "pair61",
+      "positive": false,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 15,
+      "pair": "pair11",
+      "positive": false,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 16,
+      "pair": "pair51",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 17,
+      "pair": "pair03",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 18,
+      "pair": "pair54",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 19,
+      "pair": "pair69",
+      "positive": true,
+      "hit": false,
+      "compat_hit": false,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 20,
+      "pair": "pair38",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 21,
+      "pair": "pair79",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 22,
+      "pair": "pair05",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 23,
+      "pair": "pair06",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 24,
+      "pair": "pair14",
+      "positive": false,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 25,
+      "pair": "pair42",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 26,
+      "pair": "pair52",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 27,
+      "pair": "pair60",
+      "positive": true,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 28,
+      "pair": "pair72",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 29,
+      "pair": "pair74",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 30,
+      "pair": "pair69",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 31,
+      "pair": "pair64",
+      "positive": true,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 32,
+      "pair": "pair66",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 33,
+      "pair": "pair49",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 34,
+      "pair": "pair29",
+      "positive": false,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 35,
+      "pair": "pair41",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 36,
+      "pair": "pair56",
+      "positive": false,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 37,
+      "pair": "pair55",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 38,
+      "pair": "pair27",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 39,
+      "pair": "pair46",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 40,
+      "pair": "pair55",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 41,
+      "pair": "pair37",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 42,
+      "pair": "pair26",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 43,
+      "pair": "pair08",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 44,
+      "pair": "pair51",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 45,
+      "pair": "pair10",
+      "positive": true,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 46,
+      "pair": "pair40",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 47,
+      "pair": "pair01",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 48,
+      "pair": "pair70",
+      "positive": true,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 49,
+      "pair": "pair08",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 50,
+      "pair": "pair38",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 51,
+      "pair": "pair21",
+      "positive": true,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 52,
+      "pair": "pair44",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 53,
+      "pair": "pair24",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 54,
+      "pair": "pair80",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 55,
+      "pair": "pair01",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 56,
+      "pair": "pair34",
+      "positive": false,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 57,
+      "pair": "pair73",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 58,
+      "pair": "pair48",
+      "positive": false,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 59,
+      "pair": "pair53",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 60,
+      "pair": "pair33",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 61,
+      "pair": "pair72",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 62,
+      "pair": "pair76",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 63,
+      "pair": "pair20",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 64,
+      "pair": "pair23",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 65,
+      "pair": "pair18",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 66,
+      "pair": "pair49",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 67,
+      "pair": "pair09",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 68,
+      "pair": "pair36",
+      "positive": true,
+      "hit": false,
+      "compat_hit": false,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 69,
+      "pair": "pair30",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 70,
+      "pair": "pair24",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 71,
+      "pair": "pair54",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 72,
+      "pair": "pair03",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 73,
+      "pair": "pair06",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 74,
+      "pair": "pair02",
+      "positive": false,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 75,
+      "pair": "pair71",
+      "positive": true,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 76,
+      "pair": "pair50",
+      "positive": false,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 77,
+      "pair": "pair50",
+      "positive": true,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 78,
+      "pair": "pair73",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 79,
+      "pair": "pair32",
+      "positive": true,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 80,
+      "pair": "pair53",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 81,
+      "pair": "pair77",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 82,
+      "pair": "pair15",
+      "positive": false,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 83,
+      "pair": "pair36",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 84,
+      "pair": "pair62",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 85,
+      "pair": "pair12",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 86,
+      "pair": "pair43",
+      "positive": true,
+      "hit": false,
+      "compat_hit": false,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 87,
+      "pair": "pair11",
+      "positive": true,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 88,
+      "pair": "pair75",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 89,
+      "pair": "pair77",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 90,
+      "pair": "pair68",
+      "positive": true,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 91,
+      "pair": "pair21",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 92,
+      "pair": "pair66",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 93,
+      "pair": "pair19",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 94,
+      "pair": "pair13",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 95,
+      "pair": "pair59",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 96,
+      "pair": "pair10",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 97,
+      "pair": "pair58",
+      "positive": true,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 98,
+      "pair": "pair46",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 99,
+      "pair": "pair27",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 100,
+      "pair": "pair71",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 101,
+      "pair": "pair32",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 102,
+      "pair": "pair52",
+      "positive": true,
+      "hit": false,
+      "compat_hit": false,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 103,
+      "pair": "pair56",
+      "positive": true,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 104,
+      "pair": "pair62",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 105,
+      "pair": "pair67",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 106,
+      "pair": "pair25",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 107,
+      "pair": "pair78",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 108,
+      "pair": "pair16",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 109,
+      "pair": "pair40",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 110,
+      "pair": "pair48",
+      "positive": true,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 111,
+      "pair": "pair13",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 112,
+      "pair": "pair28",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 113,
+      "pair": "pair14",
+      "positive": true,
+      "hit": false,
+      "compat_hit": false,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 114,
+      "pair": "pair57",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 115,
+      "pair": "pair60",
+      "positive": false,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 116,
+      "pair": "pair41",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 117,
+      "pair": "pair23",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 118,
+      "pair": "pair20",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 119,
+      "pair": "pair68",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 120,
+      "pair": "pair39",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 121,
+      "pair": "pair22",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 122,
+      "pair": "pair02",
+      "positive": true,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 123,
+      "pair": "pair65",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 124,
+      "pair": "pair39",
+      "positive": true,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 125,
+      "pair": "pair44",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 126,
+      "pair": "pair16",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 127,
+      "pair": "pair26",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 128,
+      "pair": "pair28",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 129,
+      "pair": "pair63",
+      "positive": false,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 130,
+      "pair": "pair17",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 131,
+      "pair": "pair15",
+      "positive": true,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 132,
+      "pair": "pair35",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 133,
+      "pair": "pair57",
+      "positive": true,
+      "hit": false,
+      "compat_hit": false,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 134,
+      "pair": "pair12",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 135,
+      "pair": "pair76",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 136,
+      "pair": "pair07",
+      "positive": true,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 137,
+      "pair": "pair79",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 138,
+      "pair": "pair59",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 139,
+      "pair": "pair74",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 140,
+      "pair": "pair19",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 141,
+      "pair": "pair75",
+      "positive": true,
+      "hit": false,
+      "compat_hit": false,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 142,
+      "pair": "pair45",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 143,
+      "pair": "pair43",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 144,
+      "pair": "pair78",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 145,
+      "pair": "pair30",
+      "positive": false,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 146,
+      "pair": "pair42",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 147,
+      "pair": "pair31",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 148,
+      "pair": "pair45",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 149,
+      "pair": "pair22",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 150,
+      "pair": "pair80",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 151,
+      "pair": "pair64",
+      "positive": false,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 152,
+      "pair": "pair31",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 153,
+      "pair": "pair29",
+      "positive": true,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 154,
+      "pair": "pair65",
+      "positive": true,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 155,
+      "pair": "pair05",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 156,
+      "pair": "pair61",
+      "positive": true,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 157,
+      "pair": "pair17",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 158,
+      "pair": "pair37",
+      "positive": false,
+      "hit": true,
+      "compat_hit": true,
+      "changed": false,
+      "empty": false
+    },
+    {
+      "index": 159,
+      "pair": "pair34",
+      "positive": true,
+      "hit": true,
+      "compat_hit": true,
+      "changed": true,
+      "empty": false
+    },
+    {
+      "index": 160,
+      "pair": "pair70",
+      "positive": false,
+      "hit": false,
+      "compat_hit": false,
+      "changed": true,
+      "empty": false
+    }
+  ]
+}

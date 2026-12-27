@@ -1,0 +1,6 @@
+Python socket audit enabled for main process and CLI, child DNS guard verified
+TSV regeneration byte-identical
+Registry, 160 prompts by position and Series, 15 pixel comparisons OK
+Shuffled XLSX oracle F1=1, TSV copy F1=0, conservation=1
+run.py --mode eval, TesseractFast XLSX, 160 rows match saved metrics
+Corrupt TSV rejected locally
